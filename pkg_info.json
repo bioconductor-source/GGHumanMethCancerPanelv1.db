@@ -1,0 +1,8 @@
+{
+  "filename": "GGHumanMethCancerPanelv1.db_1.4.1.tar.gz",
+  "maintainer": "Sean Davis <sdavis2@mail.nih.gov>",
+  "package": "GGHumanMethCancerPanelv1.db",
+  "source_ver": "src/contrib/GGHumanMethCancerPanelv1.db_1.4.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/GGHumanMethCancerPanelv1.db_1.4.1.tar.gz",
+  "version": "1.4.1"
+}
